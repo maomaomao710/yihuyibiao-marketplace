@@ -1,0 +1,16 @@
+{
+  "name": "一户一表生成器市场",
+  "description": "银行合作营销明白纸（一户一表）单页 A4 竖向 PDF 生成器，数据驱动，可换银行复用。",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "一户一表生成器",
+      "source": {
+        "source": "github",
+        "repo": "maomaomao710/yihuyibiao-marketplace",
+        "path": "excel-briefing-generator"
+      },
+      "description": "将银行合作营销明白纸 Excel 文件转换为一张 A4 竖向 PDF（核心经营指标与同业对比、评级授信与收入贡献、业务合作全景、下一步合作策略/客户诉求/风险管理等完整信息）。版式/配色/字号已锁定，换银行只换数据，外观完全不变。"
+    }
+  ]
+}
